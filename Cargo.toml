@@ -1,0 +1,9 @@
+[package]
+name = "sha256_bristol_fashion_rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bitvec = "1.0.1"
+sha2 = "0.10.9"
+thiserror = "2.0.16"
